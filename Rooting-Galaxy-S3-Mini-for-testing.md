@@ -12,7 +12,7 @@ https://github.com/opengapps/opengapps/wiki/FAQ#11-open-gapps-install-failed-wit
 
 
 6. Enable SuperSu
-
+https://download.lineageos.org/extras
 https://forum.xda-developers.com/galaxy-s2/general/rom-t3555834
 
 
