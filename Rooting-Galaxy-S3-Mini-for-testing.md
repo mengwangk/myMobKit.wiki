@@ -21,6 +21,8 @@ https://download.lineageos.org/extras
 
 https://forum.xda-developers.com/galaxy-s2/general/rom-t3555834
 
+create /data/.supersu with SYSTEMLESS=false to install SuperSu
+
 
 
 
